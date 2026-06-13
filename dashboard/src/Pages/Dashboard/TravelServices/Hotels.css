@@ -1,0 +1,81 @@
+.hotels-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.page-title {
+    text-align: center;
+    color: #0077cc;
+    margin-bottom: 20px;
+}
+
+.hotels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.hotel-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.hotel-card:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.hotel-img-wrapper {
+    width: 100%;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+
+.hotel-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.hotel-content {
+    padding: 15px;
+}
+
+.hotel-content h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: #333;
+}
+
+.hotel-content p {
+    font-size: 14px;
+    color: #555;
+    margin: 4px 0;
+}
+
+.hotel-content a {
+    color: #0077cc;
+    text-decoration: none;
+}
+
+
+.filters select {
+    padding: 6px 15px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    width: max-content;
+    min-width: 140px; 
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filters select:hover {
+    border-color: #0077cc;
+}

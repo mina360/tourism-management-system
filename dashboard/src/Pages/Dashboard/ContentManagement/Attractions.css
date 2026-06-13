@@ -1,0 +1,231 @@
+.attractions-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  color: #0077cc;
+  margin-bottom: 30px;
+}
+
+.attraction-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.attractions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.attraction-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-image-attraction {
+  width: 100%;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  background-color: #eee;
+}
+
+.card-content-attraction {
+  padding: 15px;
+}
+
+.card-content-attraction h2 {
+  margin: 0 0 8px;
+  color: #333;
+}
+
+.card-content-attraction p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+.attraction-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #eee;
+}
+
+.attraction-info {
+  padding: 15px;
+}
+
+.attraction-info h3 {
+  margin: 0 0 8px;
+  color: #333;
+}
+
+.attraction-desc {
+  margin: 0 0 10px;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.attraction-address {
+  font-size: 13px;
+  color: #444;
+  background: #f4faff;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.attraction-address p {
+  margin: 3px 0;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+
+.filter-dropdown {
+  padding: 10px 14px;
+  border: 2px solid #0077b6;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: #fff;
+  color: #333;
+}
+
+.filter-dropdown:focus {
+  border-color: #023e8a;
+  box-shadow: 0 0 6px rgba(0, 119, 182, 0.3);
+}
+
+
+.filters-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* pushes button to the right */
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-dropdown {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  flex: 1; /* dropdown takes available space */
+  max-width: 250px;
+}
+
+.create-btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+	margin-left: 750px;;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.create-btn:hover {
+  background-color: #45a049;
+}
+
+
+
+.modal {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 1000px;          /* increase width */
+  max-width: 95%;         /* responsive max width */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.modal-content {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;        /* allow stacking on small screens */
+}
+
+.modal-image {
+  flex: 1;
+  min-width: 200px;       /* ensure image box doesn't shrink too much */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 180px;
+}
+
+.modal-inputs {
+  flex: 2;
+  min-width: 300px;       /* ensure inputs have space */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.image-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: #0077b6;
+}
+
+.image-label input[type="file"] {
+  display: none;
+}
+
+
+.modal-inputs input,
+.modal-inputs textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.modal-inputs textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.modal-inputs select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}

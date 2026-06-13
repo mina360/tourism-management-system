@@ -1,0 +1,228 @@
+.private-trip-requests {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.requests-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.request-card {
+  width: 220px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease;
+  background: #f9f9f9;
+}
+
+.request-card:hover {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.request-details { 
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #888;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.empty-msg {
+  color: #777;
+  font-style: italic;
+}
+
+
+.request-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.request-card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.pricate-activities-section h4,
+.participants-section h4,
+.refined-trip h4 {
+    margin: 15px 0 8px;
+    color: #0056b3;
+}
+
+
+
+.private-activity-card {
+    background: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: row; /* Make it rectangle horizontally */
+    height: 80px; /* Smaller card height */
+}
+
+.private-activity-card img {
+    width: 80px;  /* fixed width for rectangle */
+    height: 100%;
+    object-fit: cover;
+    background: #eee;
+}
+
+.private-activity-card div {
+    padding: 8px;
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Fix spacing between activity cards */
+.private-activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 80px; /* increase gap from 10px to 15px */
+}
+
+/* Ensure participants list items are full width (one per line) */
+.participants-section {
+    display: block; /* remove flex */
+    margin-top: 10px;
+}
+
+.participants-section p {
+    display: block; /* full width */
+    margin: 5px 0;  /* space between participants */
+    font-size: 13px;
+    background: #eef2f7;
+    padding: 5px 8px;
+    border-radius: 6px;
+}
+
+
+
+/* Popup CSS */
+.popup-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+.popup-card label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.popup-card input, .popup-card textarea {
+  width: 100%;
+  margin-top: 5px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.popup-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.popup-buttons button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.popup-buttons button:first-child {
+  background: gray;
+  color: white;
+}
+
+.popup-buttons button:last-child {
+  background: blue;
+  color: white;
+}
+
+
+
+
+.modal-overlay {
+  position: fixed;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content:center;
+  align-items:center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 16px;
+  width: 500px;
+  max-width: 95%;
+  max-height: 90%;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal h4 {
+  margin-top:0;
+  margin-bottom:10px;
+  color: #0077cc;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom:5px;
+}
+
+.form-group input, .form-group textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+textarea { resize: vertical; min-height:60px; }
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-buttons button:first-child { background:#0077cc; color:white; }
+.modal-buttons button:last-child { background:#ccc; color:black; }

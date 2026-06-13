@@ -1,0 +1,288 @@
+.blacklist-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #0077cc;
+}
+
+.black-requests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 20px;
+}
+
+.black-request-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: all 0.2s ease;
+}
+
+.black-request-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Meta (ID + date) */
+.meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #666;
+}
+
+.request-id {
+  background: #f2f6ff;
+  color: #3b6bcb;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.request-date {
+  opacity: 0.9;
+}
+
+.profiles-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.profile-img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+
+.profile-section h3 {
+  margin: 0 0 2px;
+  font-size: 15px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-section p {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.role-pill {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e8f1ff;
+  color: #1f60c4;
+  font-weight: 600;
+}
+
+.role-pill.role-tourist {
+  background: #eaf8f1;
+  color: #177c52;
+}
+
+.trip-section {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 15px;
+  align-items: stretch;
+}
+
+.trip-img {
+  width: 100%;
+  height: 100%;
+  max-height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.trip-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.trip-details h4 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: #0077cc;
+}
+
+.trip-details .trip-desc {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.trip-details .trip-dates {
+  margin: 0;
+  font-size: 13px;
+  color: #555;
+}
+
+/* Details */
+.details-section p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Status badges */
+.status {
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status.accepted {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status.rejected,
+.status.denied {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Actions */
+.actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.block-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #333;
+}
+
+.block-toggle input {
+  width: 16px;
+  height: 16px;
+}
+
+.actions-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.accept-btn,
+.reject-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.accept-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.accept-btn:hover {
+  background-color: #218838;
+}
+
+.reject-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.reject-btn:hover {
+  background-color: #c82333;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .profiles-row {
+    flex-direction: column;
+  }
+  .trip-section {
+    grid-template-columns: 1fr; 
+  }
+  .trip-img {
+    max-height: 220px;
+  }
+}
+
+.remove-btn {
+  background-color: #ffc107;
+  color: #212529;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.remove-btn:hover {
+  background-color: #e0a800;
+}
+
+.filter-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 6px 12px;
+    border: 1px solid #0077cc;
+    background: white;
+    color: #0077cc;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.filter-btn:hover {
+    background: #0077cc;
+    color: white;
+}
+
+.filter-btn.active {
+    background: #0077cc;
+    color: white;
+}

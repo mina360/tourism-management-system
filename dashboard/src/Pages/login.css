@@ -1,0 +1,90 @@
+.login-parent {
+    width: 900px;
+    height: 400px;
+    border: 2px solid #005aa3;
+    margin-left: 20%;
+    margin-top: 8%;
+    display: flex;
+    align-items: center;
+    background-color: #b2d0f0;
+    border-radius: 10px;
+}
+
+.login-form-div {
+    width: 50%;
+}
+
+.login-img-div {
+    width: 50%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.login-h1{
+    padding: 25px 0px;
+    align-items: center;
+    color: #005aa3;
+}
+
+.login-button {
+    padding: 8px 18px;
+    background-color: #005aa3;
+    transition: 0.3s;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    /* margin-left: 40%; */
+    margin-top: 10px;
+}
+
+.login-button:hover{
+    background-color: #61a9f6;
+    cursor: pointer;
+}
+
+.login-label-name {
+    color: #005aa3;
+}
+
+.login-form-div {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.login-form-div input[type="email"],
+.login-form-div input[type="password"] {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.login-form-div input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.15);
+}
+
+.login-label-name {
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #005aa3;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: -10px;
+    margin-bottom: 5px;
+}
+
+.login-button {
+    align-self: center;
+}

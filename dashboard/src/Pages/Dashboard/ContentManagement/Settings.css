@@ -1,0 +1,54 @@
+.settings-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.settings-container h2 {
+    text-align: center;
+    color: #0077cc;
+    margin-bottom: 20px;
+}
+
+.settings-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.settings-table th,
+.settings-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.settings-table th {
+    background: #f2f6ff;
+    color: #0077cc;
+}
+
+.settings-table input[type="text"] {
+    width: 80px;
+    padding: 4px 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.save-btn {
+    padding: 6px 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.save-btn:hover {
+    background-color: #218838;
+}

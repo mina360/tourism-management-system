@@ -1,0 +1,194 @@
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+  padding: 30px;
+}
+
+.container {
+  width: 1050px;
+  margin: auto;
+}
+
+.list-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  padding: 0 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.row-card {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px 25px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  align-items: center;
+  column-gap: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.profile .info {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile .info .title {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.profile .info .username {
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+}
+
+.status span {
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+}
+
+.status.active span {
+  background-color: green;
+}
+
+.status.inactive span {
+  background-color: red;
+}
+
+.location {
+  color: #333;
+}
+
+.action svg {
+  cursor: pointer;
+}
+
+.action {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+
+.users-page {
+  display: flex;
+  gap: 20px; /* space between buttons and table */
+}
+
+.role-buttons-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.role-buttons-vertical button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #f0f0f0;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+.role-buttons-vertical button:hover {
+  background-color: #dcdcdc;
+}
+
+.role-buttons-vertical button.active {
+  background-color: #007bff;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+
+.users-page {
+  display: flex;
+  gap: 40px; 
+  margin-left: 250px; 
+}
+
+.role-buttons-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.role-buttons-vertical button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #f0f0f0;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+.role-buttons-vertical button:hover {
+  background-color: #dcdcdc;
+}
+
+.role-buttons-vertical button.active {
+  background-color: #007bff;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.users-page {
+  display: flex;
+  gap: 40px; 
+  margin-left: 250px; /* space for left role buttons */
+}
+
+.users-table-container {
+  display: flex;
+  width: 100%;
+  position: relative;
+}
+
+.create-user-buttons-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-left: 20px;
+  position: sticky;
+  top: 20px; /* keeps buttons visible when scrolling */
+}
+
+.btn-create-user {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.btn-create-user:hover {
+  background-color: #0056b3;
+}
