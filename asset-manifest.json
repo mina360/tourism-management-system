@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/tourism-management-system/static/css/main.25cbae15.css",
-    "main.js": "/tourism-management-system/static/js/main.2269404e.js",
+    "main.js": "/tourism-management-system/static/js/main.767b45c1.js",
     "static/media/logo2.jpg": "/tourism-management-system/static/media/logo2.efd60c9facbf4dfcc83c.jpg",
     "static/media/download.jpg": "/tourism-management-system/static/media/download.a2c27cc37896c822acc5.jpg",
     "index.html": "/tourism-management-system/index.html",
     "main.25cbae15.css.map": "/tourism-management-system/static/css/main.25cbae15.css.map",
-    "main.2269404e.js.map": "/tourism-management-system/static/js/main.2269404e.js.map"
+    "main.767b45c1.js.map": "/tourism-management-system/static/js/main.767b45c1.js.map"
   },
   "entrypoints": [
     "static/css/main.25cbae15.css",
-    "static/js/main.2269404e.js"
+    "static/js/main.767b45c1.js"
   ]
 }
